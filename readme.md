@@ -20,3 +20,12 @@ Ce plugin nécessite l'ajout d'ACF Pro dans le dossier `vendor/advanced-custom-f
 Le custom post type créé par le plugin est realisation-mmi
 Pour créer vos propres templates à destination d'un public large (portfolio pro), basez vous sur cette clé.
 
+Pour utiliser les champs alternatifs (en dessous des champs pédagogiques de chaque réalisation), utilisez ces clés : 
+
+Titre alternatif : titre
+Image à la une : image_a_la_une
+Description alternative : description
+Galerie : galerie
+
+Vous pouvez également créer vos propres groupes de champs en les reliant à realisation-mmi avec le plugin ACF
+
